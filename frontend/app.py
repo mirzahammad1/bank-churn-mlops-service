@@ -4,6 +4,7 @@ Run from bank_churn_app/frontend/:
     streamlit run app.py
 """
 
+import os
 import streamlit as st
 import requests
 import json
@@ -17,7 +18,7 @@ st.set_page_config(
 )
 
 # ── Backend URL ───────────────────────────────────────────────────────────────
-BACKEND_URL = "http://127.0.0.1:8000"
+BACKEND_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000")
 
 # ── Custom CSS ────────────────────────────────────────────────────────────────
 st.markdown("""

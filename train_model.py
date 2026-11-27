@@ -1,10 +1,10 @@
 """
-Bank Churn Prediction - Model Training Script
-==========================================
-Run this FIRST from the bank_churn_app/ directory:
+Bank Churn MLOps Service - Model Training Script
+================================================
+Run from the repository root:
     python train_model.py
 
-Produces:  backend/model.pkl
+Produces: backend/model.pkl
 """
 
 import os
@@ -24,7 +24,7 @@ from sklearn.metrics import (
 )
 
 # ── 1. Load Dataset ───────────────────────────────────────────────────────────
-CSV_PATH = "bank_churn_modelling.csv"
+CSV_PATH = os.path.join("data", "bank_churn_modelling.csv")
 print(f"[INFO] Loading dataset from '{CSV_PATH}' ...")
 df = pd.read_csv(CSV_PATH)
 print(f"[INFO] Dataset shape: {df.shape}")
