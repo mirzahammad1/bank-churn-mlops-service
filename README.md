@@ -1,3 +1,5 @@
+![Bank Churn MLOps Service](assets/banner.png)
+
 # Bank Churn MLOps Service
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -124,6 +126,12 @@ cd frontend && streamlit run app.py
   "churn_label": "No Churn"
 }
 ```
+
+---
+
+## Dataset Churn Profile
+
+![Bank Churn Rate by Geography](assets/churn_by_geography.png)
 
 ---
 
